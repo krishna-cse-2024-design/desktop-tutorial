@@ -10,5 +10,6 @@ class Solution:
             elif numbers[i] + numbers[j] > target:
                 j -= 1
 
-            else:
+            elif numbers[i] + numbers[j] < target:
                 i += 1
+        return -1
