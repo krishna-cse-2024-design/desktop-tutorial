@@ -1,10 +1,10 @@
 class Solution:
     def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
-        s = set()
+        seen = set()
         for b in bulbs:
-            if b in s:
-                s.remove(b)
+            if b in seen:
+                seen.remove(b)
             else:
-                s.add(b)
-        return sorted(s)
+                seen.add(b)
+        return sorted(seen)
         
